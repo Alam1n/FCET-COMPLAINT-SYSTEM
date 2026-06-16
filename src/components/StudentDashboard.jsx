@@ -156,7 +156,6 @@ return (
               <option value="Course Registration">Course Registration</option>
               <option value="Academic Issue">Academic Issue</option>
               <option value="Lecturer Conduct">Lecturer Conduct</option>
-              <option value="Accommodation">Accommodation</option>
             </select>
           </div>
 
@@ -166,7 +165,7 @@ return (
             style={{ width: '100%', padding: '10px', marginBottom: '15px', borderRadius: '5px', border: '1px solid #ccc', boxSizing: 'border-box' }}
             value={course} onChange={(e) => setCourse(e.target.value)} 
           />
-              <label style={{ fontSize: '0.9em', fontWeight: '900', color: '#000', display: 'block', marginBottom: '5px' }}>Target Student Matric/Lecturer Name</label>
+              <label style={{ fontSize: '0.9em', fontWeight: '900', color: '#000', display: 'block', marginBottom: '5px' }}>Student Matric/Lecturer Name</label>
           <input 
             placeholder="Target Student Matric (Optional)" 
             style={{ width: '100%', padding: '10px', marginBottom: '15px', borderRadius: '5px', border: '1px solid #ccc', boxSizing: 'border-box' }}

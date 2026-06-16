@@ -184,7 +184,7 @@ const LecturerDashboard = ({ user }) => {
             value={course} onChange={(e) => setCourse(e.target.value)} 
           />
 
-          <label style={{ fontWeight: '900', color: '#000', display: 'block', marginBottom: '8px' }}>TARGET STUDENT MATRIC</label>
+          <label style={{ fontWeight: '900', color: '#000', display: 'block', marginBottom: '8px' }}>STUDENT MATRIC</label>
           <input 
             type="text" placeholder="e.g. 20/03SEN001" 
             style={{ width: '100%', padding: '12px', marginBottom: '20px', borderRadius: '5px', border: '2px solid #ccc', boxSizing: 'border-box', fontWeight: 'bold' }}
